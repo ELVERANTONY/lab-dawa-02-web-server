@@ -1,0 +1,12 @@
+{{#each students}}
+<tr>
+    <td>{{this.name}}</td>
+
+    {{#if this.aprobado}}
+        <td style="color: green;">{{this.grade}}</td>
+    {{else}}
+        <td style="color: red;">{{this.grade}}</td>
+    {{/if}}
+
+</tr>
+{{/each}}
