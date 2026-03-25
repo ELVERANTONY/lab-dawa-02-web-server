@@ -7,7 +7,7 @@ const PORT = 3000;
 
 const server = http.createServer((req, res) => {
 
-    // 🟩 HOME
+    // HOME
     if (req.url === "/") {
 
         const filePath = path.join(__dirname, "views", "home.hbs");
@@ -34,7 +34,7 @@ const server = http.createServer((req, res) => {
         });
     }
 
-    // 🟨 ABOUT
+    // ABOUT
     else if (req.url === "/about") {
 
         const filePath = path.join(__dirname, "views", "about.hbs");
